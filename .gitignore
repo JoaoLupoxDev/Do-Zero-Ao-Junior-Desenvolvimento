@@ -1,0 +1,7 @@
+# Rascunhos locais de issues do Antigravity
+.issues/
+.agents/
+
+# Cache Python gerado pelos scripts de automação
+__pycache__/
+*.py[cod]
